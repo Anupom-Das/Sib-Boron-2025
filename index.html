@@ -1,0 +1,1688 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070d2e">
+
+    <meta name="description" content="মহাকাল বরণ উৎসব | NSTU Central Temple">
+
+    <title>মহাকাল বরণ উৎসব | NSTU Central Temple</title>
+
+    <link rel="stylesheet" href="mohakal.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+
+    <style>
+        
+/* =========================================
+   MOHAKAL BORON FESTIVAL
+   MIDNIGHT KRISHNA / ROYAL TEMPLE THEME
+========================================= */
+
+:root {
+    --night: #070d2e;
+    --deep: #0b1440;
+    --royal: #142a6b;
+    --gold: #f6c453;
+    --gold2: #ffe29a;
+    --teal: #1fb5a8;
+    --ink: #f4f1ea;
+    --mut: rgba(244,241,234,.74);
+    --glass: rgba(255,255,255,.06);
+    --line: rgba(246,196,83,.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Noto Sans Bengali','Poppins',sans-serif;
+    background:
+        radial-gradient(circle at 10% 10%,rgba(31,181,168,.13),transparent 30%),
+        radial-gradient(circle at 90% 30%,rgba(246,196,83,.12),transparent 30%),
+        linear-gradient(180deg,#060b26,#0b1440,#070d2e);
+    color: var(--ink);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+img,video {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.gold {
+    background: linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* NAVBAR */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(7,13,46,.9);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--line);
+}
+
+.navbar {
+    max-width: 1200px;
+    height: 68px;
+    padding: 0 20px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font: 700 1rem Poppins,sans-serif;
+}
+
+.logo span:first-child {
+    font-size: 27px;
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-links a {
+    padding: 8px 15px;
+    border-radius: 30px;
+    color: var(--mut);
+    font-size: .9rem;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.on {
+    background: linear-gradient(135deg,var(--gold2),var(--gold));
+    color: #281c00;
+}
+
+/* MENU */
+
+.menu-btn {
+    display: none;
+    width: 43px;
+    height: 43px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--glass);
+    position: relative;
+}
+
+.bars,
+.bars::before,
+.bars::after {
+    position: absolute;
+    width: 19px;
+    height: 2px;
+    background: var(--gold);
+    left: 11px;
+    transition: .3s;
+}
+
+.bars {
+    top: 20px;
+}
+
+.bars::before,
+.bars::after {
+    content: "";
+    left: 0;
+}
+
+.bars::before { top: -6px; }
+.bars::after { top: 6px; }
+
+.menu-btn[aria-expanded="true"] .bars {
+    background: transparent;
+}
+
+.menu-btn[aria-expanded="true"] .bars::before {
+    top: 0;
+    transform: rotate(45deg);
+}
+
+.menu-btn[aria-expanded="true"] .bars::after {
+    top: 0;
+    transform: rotate(-45deg);
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+    position: fixed;
+    right: 22px;
+    bottom: 75px;
+    z-index: 900;
+    padding: 11px 19px;
+    border-radius: 50px;
+    background: rgba(11,20,64,.95);
+    border: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+    font-size: .85rem;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.back-btn:hover {
+    background: var(--gold);
+    color: #241900;
+    transform: translateY(-3px);
+}
+
+/* HERO */
+
+.hero {
+    max-width: 1200px;
+    padding: 25px 20px 0;
+    margin: auto;
+}
+
+.hero-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 620px;
+    border-radius: 30px;
+    border: 1px solid var(--line);
+    background:
+        radial-gradient(circle at 50% 25%,rgba(246,196,83,.2),transparent 35%),
+        linear-gradient(180deg,#172d79,#0b1440 60%,#070d2e);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-glow {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: rgba(246,196,83,.18);
+    filter: blur(75px);
+    animation: pulse 5s infinite alternate;
+}
+
+@keyframes pulse {
+    to { opacity: .45; transform: translateX(-50%) scale(1.25); }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+}
+
+.hero-symbol {
+    font-size: clamp(70px,12vw,125px);
+    color: var(--gold);
+    text-shadow: 0 0 45px rgba(246,196,83,.45);
+    line-height: 1.5;
+}
+
+.mantra {
+    color: var(--gold2);
+    font-size: 1.15rem;
+    margin-bottom: 15px;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 6px 18px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    color: var(--gold2);
+    background: var(--glass);
+    font: 600 .75rem Poppins,sans-serif;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(2rem,6vw,4.1rem);
+    margin: 18px 0;
+    line-height: 1.4;
+}
+
+.divider {
+    color: var(--gold);
+    margin: 10px auto;
+    font-size: 22px;
+}
+
+.hero-sub {
+    max-width: 620px;
+    color: var(--mut);
+    margin: 15px auto 28px;
+    font-size: clamp(.95rem,2vw,1.15rem);
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-gold {
+    color: #251900;
+    background: linear-gradient(135deg,var(--gold2),var(--gold));
+}
+
+.btn-ghost {
+    border: 1px solid var(--line);
+    background: var(--glass);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 10px;
+    font-size: 55px;
+    color: var(--gold);
+    opacity: .25;
+}
+
+/* SECTIONS */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 20px;
+}
+
+.heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.small {
+    display: inline-block;
+    color: var(--gold);
+    font: 700 .72rem Poppins,sans-serif;
+    letter-spacing: 3px;
+    padding: 6px 15px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    margin-bottom: 12px;
+}
+
+.heading h2 {
+    font-size: clamp(1.7rem,4vw,2.6rem);
+}
+
+.heading p {
+    color: var(--mut);
+}
+
+.card {
+    background: var(--glass);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 50px rgba(0,0,0,.25);
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    padding: 28px;
+}
+
+.about-text h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: var(--mut);
+    margin-bottom: 13px;
+}
+
+.event-date {
+    color: var(--gold2) !important;
+    font-weight: 700;
+}
+
+.about-image {
+    height: 380px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PHOTO SLIDESHOW */
+
+.slider-container {
+    position: relative;
+    max-width: 950px;
+    margin: auto;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    overflow: hidden;
+    background: #05091e;
+    box-shadow: 0 20px 55px rgba(0,0,0,.4);
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .8s ease;
+}
+
+.slide.active {
+    opacity: 1;
+    visibility: visible;
+    z-index: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: zoom-in;
+}
+
+.slide-arrow {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    color: white;
+    background: rgba(5,10,35,.7);
+    font-size: 19px;
+    transition: .3s;
+}
+
+.slide-arrow:hover {
+    background: var(--gold);
+    color: #251900;
+}
+
+.slide-arrow.prev { left: 15px; }
+.slide-arrow.next { right: 15px; }
+
+.slide-counter {
+    position: absolute;
+    z-index: 5;
+    right: 15px;
+    top: 15px;
+    padding: 5px 13px;
+    border-radius: 30px;
+    background: rgba(0,0,0,.65);
+    color: white;
+    font: 600 .8rem Poppins,sans-serif;
+}
+
+.slide-dots {
+    position: absolute;
+    z-index: 5;
+    bottom: 14px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.slide-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,.5);
+    transition: .3s;
+}
+
+.slide-dot.active {
+    width: 25px;
+    border-radius: 20px;
+    background: var(--gold);
+}
+
+.gallery-hint {
+    text-align: center;
+    color: var(--mut);
+    margin-top: 17px;
+    font-size: .85rem;
+}
+
+/* VIDEO SECTION */
+
+.video-container {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.video-card {
+    overflow: hidden;
+    transition: .35s;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.video-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
+.video-frame video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.video-info {
+    padding: 22px;
+    text-align: center;
+}
+
+.video-number {
+    color: var(--gold);
+    font: 700 .72rem Poppins,sans-serif;
+    letter-spacing: 2px;
+}
+
+.video-info h3 {
+    font-size: clamp(1.05rem,3vw,1.35rem);
+    margin: 7px 0;
+}
+
+.video-info p {
+    color: var(--mut);
+    font-size: .9rem;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 60px 85px;
+    background: rgba(2,5,20,.97);
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+}
+
+.lightbox.on {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lightbox img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.close-btn,
+.lb-arrow {
+    position: absolute;
+    z-index: 5;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: rgba(255,255,255,.13);
+    color: white;
+    width: 44px;
+    height: 44px;
+    font-size: 25px;
+}
+
+.close-btn {
+    top: 15px;
+    right: 18px;
+}
+
+.lb-arrow {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.lb-prev { left: 15px; }
+.lb-next { right: 15px; }
+
+.lb-arrow:hover,
+.close-btn:hover {
+    background: var(--gold);
+    color: #251900;
+}
+
+.lb-bottom {
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font: 600 .85rem Poppins,sans-serif;
+}
+
+.lb-bottom a {
+    padding: 8px 18px;
+    border-radius: 30px;
+    background: linear-gradient(135deg,var(--gold2),var(--gold));
+    color: #251900;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 30px;
+    background: rgba(3,6,22,.9);
+    border-top: 1px solid var(--line);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 45px 20px 20px;
+    text-align: center;
+}
+
+.footer-logo {
+    font: 700 1.3rem Poppins,sans-serif;
+    color: var(--gold);
+}
+
+.footer-content p {
+    color: var(--mut);
+    margin: 10px 0 20px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.1);
+    margin-top: 25px;
+    padding-top: 17px;
+    color: rgba(255,255,255,.5);
+    font-size: .8rem;
+}
+
+/* SCROLL TOP */
+
+#topBtn {
+    position: fixed;
+    bottom: 18px;
+    right: 22px;
+    width: 45px;
+    height: 45px;
+    border: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg,var(--gold2),var(--gold));
+    color: #251900;
+    font-size: 22px;
+    z-index: 900;
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+}
+
+#topBtn.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* REVEAL */
+
+.js .reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: .8s ease;
+}
+
+.js .reveal.on {
+    opacity: 1;
+    transform: none;
+}
+
+/* TABLET */
+
+@media(max-width:900px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        max-height: 0;
+        overflow: hidden;
+        background: rgba(7,13,46,.98);
+        transition: max-height .35s;
+    }
+
+    nav.on {
+        max-height: 350px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        padding: 12px 20px 20px;
+    }
+
+    .nav-links a {
+        text-align: center;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        height: auto;
+        aspect-ratio: 4/3;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .navbar {
+        padding: 0 13px;
+    }
+
+    .logo {
+        font-size: .84rem;
+    }
+
+    .hero {
+        padding: 15px 12px 0;
+    }
+
+    .hero-card {
+        min-height: 540px;
+        border-radius: 23px;
+        padding: 35px 17px;
+    }
+
+    .hero h1 {
+        font-size: clamp(1.8rem,8vw,2.6rem);
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .section {
+        padding: 55px 14px;
+    }
+
+    .about {
+        padding: 17px;
+        gap: 20px;
+    }
+
+    .about-text h3 {
+        font-size: 1.35rem;
+    }
+
+    .slider {
+        aspect-ratio: 4/5;
+    }
+
+    .slide img {
+        object-fit: contain;
+    }
+
+    .slide-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 15px;
+    }
+
+    .slide-arrow.prev { left: 8px; }
+    .slide-arrow.next { right: 8px; }
+
+    .video-container {
+        gap: 22px;
+    }
+
+    .video-card {
+        border-radius: 17px;
+    }
+
+    .video-info {
+        padding: 16px 12px;
+    }
+
+    .back-btn {
+        right: 13px;
+        bottom: 72px;
+        padding: 9px 14px;
+        font-size: .78rem;
+    }
+
+    #topBtn {
+        right: 13px;
+        bottom: 14px;
+    }
+
+    .lightbox {
+        padding: 60px 42px 85px;
+    }
+
+    .lightbox img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .close-btn {
+        top: 12px;
+        right: 12px;
+        width: 38px;
+        height: 38px;
+    }
+
+    .lb-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 17px;
+    }
+
+    .lb-prev { left: 5px; }
+    .lb-next { right: 5px; }
+
+    .lb-bottom {
+        bottom: 15px;
+    }
+
+    .footer-content {
+        padding: 35px 15px 18px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media(max-width:360px) {
+
+    .logo {
+        font-size: .75rem;
+    }
+
+    .hero-card {
+        min-height: 500px;
+    }
+
+    .slider {
+        aspect-ratio: 3/4;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+    <div class="navbar">
+
+        <a href="index.html" class="logo">
+            <span>🕉️</span>
+            <span>Central Temple NSTU</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn"
+            aria-label="Open Menu" aria-expanded="false">
+            <span class="bars"></span>
+        </button>
+
+        <nav id="navMenu">
+            <div class="nav-links">
+                <a href="../../index.html">Home</a>
+                <a href="../../events.html" class="on">View Festivals</a>
+                <a href="../../committee.html">Committee</a>
+                <a href="../../videos.html">Videos</a>
+            </div>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- ================= BACK BUTTON ================= -->
+
+<a href="../../events.html" class="back-btn">
+    ← Back 
+</a>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="hero-card">
+
+        <div class="hero-glow"></div>
+
+        <div class="hero-symbol">🕉️</div>
+
+        <div class="hero-content">
+
+            <p class="mantra">
+                ॐ नमः शिवाय
+            </p>
+
+            <span class="hero-tag">
+                NSTU CENTRAL TEMPLE
+            </span>
+
+            <h1>
+                <span class="gold">মহাকাল বরণ উৎসব</span>
+            </h1>
+
+            <div class="divider">🔱</div>
+
+            <p class="hero-sub">
+                ভক্তি, শ্রদ্ধা ও আধ্যাত্মিকতার এক পবিত্র আয়োজন।
+                মহাকালের চরণে আমাদের বিনম্র প্রণতি।
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#gallery" class="btn btn-gold">
+                    📸 Photo Gallery
+                </a>
+
+                <a href="#videos" class="btn btn-ghost">
+                    ▶ Watch Videos
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-bottom">🔱</div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="section" id="about">
+
+    <div class="heading reveal">
+
+        <span class="small">ABOUT THE FESTIVAL</span>
+
+        <h2 class="gold">মহাকাল বরণ উৎসব</h2>
+
+        <div class="divider">🕉️</div>
+
+        
+
+    </div>
+
+    <div class="about card reveal">
+
+        <div class="about-text">
+
+            <h3 class="gold">
+                কেন্দ্রীয় উপাসনালয়ে স্থায়ীভাবে শিবলিঙ্গ স্থাপনের উদ্যোগ
+            </h3>
+
+            <p>
+                নোবিপ্রবি কেন্দ্রীয় উপাসনালয়ে স্থায়ীভাবে শিবলিঙ্গ স্থাপনের মহতী উদ্যোগ গ্রহণ করে শিক্ষার্থী পরিষদ। শিক্ষার্থী পরিষদের পক্ষ থেকে গৃহীত এই উদ্যোগ বাস্তবায়নে CSTE অ্যালামনাই এগিয়ে আসেন এবং উদ্যোগটি বাস্তবায়নের লক্ষ্যে প্রণামি প্রদান করেন।
+            </p>
+
+            <p>
+                এরই ধারাবাহিকতায়, ১৯ আগস্ট ২০২৫ তারিখে নোবিপ্রবি থেকে চট্টগ্রামের হাজারী গলির উদ্দেশ্যে যাত্রা করা হয়। সেখানে শিবলিঙ্গ ও প্রয়োজনীয় সামগ্রী ক্রয় করা হয়। পরবর্তীতে ২০ আগস্ট ২০২৫ তারিখে শিবলিঙ্গ নিয়ে নোবিপ্রবি কেন্দ্রীয় উপাসনালয়ের উদ্দেশ্যে যাত্রা করা হয়।
+            </p>
+
+            <p>
+                অবশেষে, বিকেলে বিশ্ববিদ্যালয়ের সকল সনাতনী শিক্ষার্থীর স্বতঃস্ফূর্ত অংশগ্রহণ ও আনন্দঘন পরিবেশে কেন্দ্রীয় উপাসনালয়ে শিবলিঙ্গের মহাকাল বরণ অনুষ্ঠিত হয়। এই আয়োজনের মধ্য দিয়ে কেন্দ্রীয় উপাসনালয়ে স্থায়ীভাবে শিবলিঙ্গ প্রতিষ্ঠার উদ্যোগ এক মহতী বাস্তবতায় রূপ লাভ করে।
+            </p>
+
+           
+
+        </div>
+
+        <div class="about-image">
+            <img src="4.jpeg"
+                 alt="মহাকাল বরণ উৎসব"
+                 loading="lazy">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PHOTO SLIDESHOW ================= -->
+
+<section class="section" id="gallery">
+
+    <div class="heading reveal">
+
+        <span class="small">PHOTO MEMORIES</span>
+
+        <h2 class="gold">উৎসবের আলোকচিত্র</h2>
+
+        <div class="divider">🌸</div>
+
+        <p>
+            মহাকাল বরণ উৎসবের স্মরণীয় মুহূর্তগুলো
+        </p>
+
+    </div>
+
+
+    <div class="slider-container reveal">
+
+        <div class="slider" id="slider">
+
+            <div class="slide active">
+                <img src="2.jpeg" alt="মহাকাল বরণ ১">
+            </div>
+
+            <div class="slide">
+                <img src="3.jpeg" alt="মহাকাল বরণ ২">
+            </div>
+
+            <div class="slide">
+                <img src="1.jpeg" alt="মহাকাল বরণ ৩">
+            </div>
+
+            <div class="slide">
+                <img src="5.jpeg" alt="মহাকাল বরণ ৪">
+            </div>
+
+            <div class="slide">
+                <img src="6.jpeg" alt="মহাকাল বরণ ৫">
+            </div>
+
+            <div class="slide">
+                <img src="7.jpeg" alt="মহাকাল বরণ ৬">
+            </div>
+
+            <div class="slide">
+                <img src="8.jpeg" alt="মহাকাল বরণ ৬">
+            </div>
+
+            <div class="slide">
+                <img src="9.jpeg" alt="মহাকাল বরণ ৬">
+            </div>
+
+            <div class="slide">
+                <img src="10.jpeg" alt="মহাকাল বরণ ৬">
+            </div>
+
+            <div class="slide">
+                <img src="11.jpeg" alt="মহাকাল বরণ ৬">
+            </div>
+
+        </div>
+
+        <button class="slide-arrow prev" id="prevSlide"
+                aria-label="Previous image">❮</button>
+
+        <button class="slide-arrow next" id="nextSlide"
+                aria-label="Next image">❯</button>
+
+        <div class="slide-counter" id="slideCounter">
+            1 / 6
+        </div>
+
+        <div class="slide-dots" id="slideDots"></div>
+
+    </div>
+
+    
+
+</section>
+
+
+<!-- ================= VIDEO SECTION ================= -->
+
+<section class="section" id="videos">
+
+    <div class="heading reveal">
+
+        <span class="small">VIDEO MEMORIES</span>
+
+        <h2 class="gold">উৎসবের ভিডিও</h2>
+
+        <div class="divider">🎬</div>
+
+        <p>
+            মহাকাল বরণ উৎসবের বিশেষ মুহূর্ত
+        </p>
+
+    </div>
+
+
+    <div class="video-container">
+
+        <!-- VIDEO 01 -->
+
+        <div class="video-card card reveal">
+
+            <div class="video-frame">
+
+                <video controls playsinline preload="metadata">
+
+                    <source src="Shib horodhoni.mp4"
+                            type="video/mp4">
+
+                    Your browser does not support video.
+
+                </video>
+
+            </div>
+
+            <div class="video-info">
+
+                <span class="video-number"></span>
+
+                <h3 class="gold">
+                    মহাকাল মহা হরধ্বনি 🙏
+                </h3>
+
+                <p>
+                    ভিডিওগ্রাফি: বিধান দাশ (EEE-19)
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- VIDEO 02 -->
+
+        <div class="video-card card reveal">
+
+            <div class="video-frame">
+
+                <video controls playsinline preload="metadata">
+
+                    <source src="sib boron.mp4"
+                            type="video/mp4">
+
+                    Your browser does not support video.
+
+                </video>
+
+            </div>
+
+            <div class="video-info">
+
+                <span class="video-number"></span>
+
+                <h3 class="gold">
+                    সম্পূর্ণ মহাকাল বরণ উৎসব
+                </h3>
+
+                <p>
+                   ভিডিওগ্রাফি: বিধান দাশ (EEE-19)
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= LIGHTBOX ================= -->
+
+<div class="lightbox" id="lightbox">
+
+    <button class="close-btn" id="closeLightbox"
+            aria-label="Close">&times;</button>
+
+    <button class="lb-arrow lb-prev" id="lbPrev"
+            aria-label="Previous">❮</button>
+
+    <img id="lightboxImage" src="" alt="Gallery Image">
+
+    <button class="lb-arrow lb-next" id="lbNext"
+            aria-label="Next">❯</button>
+
+    <div class="lb-bottom">
+
+        <span id="imageCount">1 / 6</span>
+
+        <a id="downloadImage" href="#" download>
+            ⬇ Download
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+            🕉️ NSTU Central Temple
+        </div>
+
+        <p>
+            A spiritual place of devotion, unity and tradition.
+        </p>
+
+       <div class="footer-links">
+    <a href="../../index.html">Home</a>
+    <a href="../../events.html">All Festivals</a>
+    <a href="../../committee.html">View Committee</a>
+</div>
+
+        <div class="copyright">
+            © 2026 NSTU Central Temple.
+            All Rights Reserved.
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= SCROLL TOP ================= -->
+
+<button id="topBtn" aria-label="Scroll to top">↑</button>
+
+
+<script >
+
+    function goBack() {
+    window.location.href = "../../events.html";
+}
+    
+/* =========================================
+   MOHAKAL BORON FESTIVAL JAVASCRIPT
+========================================= */
+
+document.documentElement.classList.add('js');
+
+/* ================= NAVBAR ================= */
+
+const menuBtn = document.getElementById('menuBtn');
+const navMenu = document.getElementById('navMenu');
+
+menuBtn.addEventListener('click', () => {
+
+    const isOpen = navMenu.classList.toggle('on');
+
+    menuBtn.setAttribute('aria-expanded', isOpen);
+
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+
+    link.addEventListener('click', () => {
+        navMenu.classList.remove('on');
+        menuBtn.setAttribute('aria-expanded', 'false');
+    });
+
+});
+
+
+/* ================= SLIDESHOW ================= */
+
+const slides = Array.from(document.querySelectorAll('.slide'));
+
+const prevSlide = document.getElementById('prevSlide');
+const nextSlide = document.getElementById('nextSlide');
+
+const slideCounter = document.getElementById('slideCounter');
+const slideDots = document.getElementById('slideDots');
+
+let currentSlide = 0;
+let slideTimer;
+let startX = 0;
+
+function createDots() {
+
+    slides.forEach((slide, index) => {
+
+        const dot = document.createElement('button');
+
+        dot.className = 'slide-dot';
+
+        dot.setAttribute('aria-label', `Go to image ${index + 1}`);
+
+        dot.addEventListener('click', () => {
+            showSlide(index);
+            restartSlideshow();
+        });
+
+        slideDots.appendChild(dot);
+
+    });
+
+}
+
+function showSlide(index) {
+
+    if (!slides.length) return;
+
+    currentSlide = (index + slides.length) % slides.length;
+
+    slides.forEach((slide, i) => {
+
+        slide.classList.toggle('active', i === currentSlide);
+
+    });
+
+    document.querySelectorAll('.slide-dot').forEach((dot, i) => {
+
+        dot.classList.toggle('active', i === currentSlide);
+
+    });
+
+    slideCounter.textContent =
+        `${currentSlide + 1} / ${slides.length}`;
+
+}
+
+function nextSlideImage() {
+    showSlide(currentSlide + 1);
+}
+
+function previousSlideImage() {
+    showSlide(currentSlide - 1);
+}
+
+function startSlideshow() {
+
+    clearInterval(slideTimer);
+
+    slideTimer = setInterval(() => {
+
+        if (!document.hidden && !lightbox.classList.contains('on')) {
+            nextSlideImage();
+        }
+
+    }, 4000);
+
+}
+
+function restartSlideshow() {
+    startSlideshow();
+}
+
+createDots();
+showSlide(0);
+startSlideshow();
+
+nextSlide.addEventListener('click', () => {
+    nextSlideImage();
+    restartSlideshow();
+});
+
+prevSlide.addEventListener('click', () => {
+    previousSlideImage();
+    restartSlideshow();
+});
+
+
+/* ================= SLIDE SWIPE ================= */
+
+const slider = document.getElementById('slider');
+
+slider.addEventListener('touchstart', e => {
+
+    startX = e.changedTouches[0].screenX;
+
+}, { passive: true });
+
+slider.addEventListener('touchend', e => {
+
+    const endX = e.changedTouches[0].screenX;
+    const distance = endX - startX;
+
+    if (Math.abs(distance) > 50) {
+
+        if (distance < 0) {
+            nextSlideImage();
+        } else {
+            previousSlideImage();
+        }
+
+        restartSlideshow();
+
+    }
+
+}, { passive: true });
+
+
+/* ================= LIGHTBOX ================= */
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+
+const closeLightboxBtn = document.getElementById('closeLightbox');
+
+const lbPrev = document.getElementById('lbPrev');
+const lbNext = document.getElementById('lbNext');
+
+const downloadImage = document.getElementById('downloadImage');
+const imageCount = document.getElementById('imageCount');
+
+let lightboxIndex = 0;
+
+const galleryImages = slides.map(slide => slide.querySelector('img'));
+
+function openLightbox(index) {
+
+    lightboxIndex = index;
+
+    lightbox.classList.add('on');
+    document.body.style.overflow = 'hidden';
+
+    updateLightbox();
+
+    clearInterval(slideTimer);
+
+}
+
+function updateLightbox() {
+
+    const img = galleryImages[lightboxIndex];
+
+    if (!img) return;
+
+    lightboxImage.src = img.currentSrc || img.src;
+    lightboxImage.alt = img.alt;
+
+    downloadImage.href = img.src;
+
+    downloadImage.download =
+        img.src.split('/').pop().split('?')[0] || 'festival-photo.jpg';
+
+    imageCount.textContent =
+        `${lightboxIndex + 1} / ${galleryImages.length}`;
+
+}
+
+function nextLightbox() {
+
+    lightboxIndex = (lightboxIndex + 1) % galleryImages.length;
+
+    updateLightbox();
+
+}
+
+function previousLightbox() {
+
+    lightboxIndex =
+        (lightboxIndex - 1 + galleryImages.length) % galleryImages.length;
+
+    updateLightbox();
+
+}
+
+function closeLightbox() {
+
+    lightbox.classList.remove('on');
+    document.body.style.overflow = '';
+
+    lightboxImage.src = '';
+
+    startSlideshow();
+
+}
+
+galleryImages.forEach((img, index) => {
+
+    img.addEventListener('click', () => {
+        openLightbox(index);
+    });
+
+});
+
+lbNext.addEventListener('click', nextLightbox);
+lbPrev.addEventListener('click', previousLightbox);
+
+closeLightboxBtn.addEventListener('click', closeLightbox);
+
+lightbox.addEventListener('click', e => {
+
+    if (e.target === lightbox) {
+        closeLightbox();
+    }
+
+});
+
+
+/* ================= KEYBOARD ================= */
+
+document.addEventListener('keydown', e => {
+
+    if (lightbox.classList.contains('on')) {
+
+        if (e.key === 'ArrowRight') nextLightbox();
+
+        if (e.key === 'ArrowLeft') previousLightbox();
+
+        if (e.key === 'Escape') closeLightbox();
+
+    }
+
+});
+
+
+/* ================= LIGHTBOX MOBILE SWIPE ================= */
+
+let touchStartX = 0;
+let touchStartY = 0;
+
+lightbox.addEventListener('touchstart', e => {
+
+    touchStartX = e.changedTouches[0].screenX;
+    touchStartY = e.changedTouches[0].screenY;
+
+}, { passive: true });
+
+lightbox.addEventListener('touchend', e => {
+
+    const endX = e.changedTouches[0].screenX;
+    const endY = e.changedTouches[0].screenY;
+
+    const dx = endX - touchStartX;
+    const dy = endY - touchStartY;
+
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)) {
+
+        if (dx < 0) {
+            nextLightbox();
+        } else {
+            previousLightbox();
+        }
+
+    }
+
+}, { passive: true });
+
+
+/* ================= SCROLL TO TOP ================= */
+
+const topBtn = document.getElementById('topBtn');
+
+window.addEventListener('scroll', () => {
+
+    topBtn.classList.toggle('show', window.scrollY > 350);
+
+});
+
+topBtn.addEventListener('click', () => {
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+
+});
+
+
+/* ================= SCROLL REVEAL ================= */
+
+const revealElements = document.querySelectorAll('.reveal');
+
+if ('IntersectionObserver' in window) {
+
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add('on');
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
+    });
+
+    revealElements.forEach(el => observer.observe(el));
+
+} else {
+
+    revealElements.forEach(el => el.classList.add('on'));
+
+}
+
+</script>
+
+</body>
+</html>
